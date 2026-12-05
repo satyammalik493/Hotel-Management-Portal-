@@ -33,10 +33,13 @@ Open the app.py python file in VC code or any other interpreter and run the comm
 Role : Admin	Username : admin	 Password : admin123    
 Role : Receptionist	Username : reception Password : hotel123
 
-Name	Enrolment No.
-Aleem Irfan	S26CSEU0513
-Navya	S26CSEU0492
-Bhat Naveed	S26CSEU0505
-Samar Veer Kalhria	S26CSEU0521
-Satyam Malik	S26CSEU0523
-Faculty Guide: Mr. Mandeep
+# Team 
+| Name | Enrolment No. |
+| --- | --- |
+| Aleem Irfan | S26CSEU0513 |
+| Navya | S26CSEU0492 |
+| Bhat Naveed | S26CSEU0505 |
+| Samar Veer Kalhria | S26CSEU0521 |
+| Satyam Malik | S26CSEU0523 |
+
+ # **Faculty Guide:** Mr. Mandeep
