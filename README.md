@@ -29,5 +29,5 @@ http://127.0.0.1:5000
 Open the app.py python file in VC code or any other interpreter and run the command in the terminal of the interpreter : pip install flask. Once the flask module is installed in the python file, run the command and you would be able to see the http://127.0.0.1:5000 URL in the terminal of the interpreter. Copy that URL and paste it into the browser.
 
 # Demo logins
-Role : Admin	Username : admin	 Password : admin123
+Role : Admin	Username : admin	 Password : admin123    
 Role : Receptionist	Username : reception Password : hotel123
